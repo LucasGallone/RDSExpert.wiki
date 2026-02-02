@@ -30,7 +30,8 @@ The user can also choose to include the PS/PTY/PTYN and Radiotext history by che
 ![export-data-2-rsz](https://github.com/user-attachments/assets/bb3d6f8d-5367-4424-9a45-c8d10ab314f7)
 <br>
 ![export-data-3-rsz](https://github.com/user-attachments/assets/6c2a0e22-570d-4eda-b8bc-b371d64ce91c)
-## Bandscan report
+
+## Detailed Bandscan report
 The concept is broadly the same as that of individual data export: RDS information is retrieved and stored in a text or PDF file.
 <br>
 However, the bandscan function allows you to record RDS information from the entire FM band of a server.

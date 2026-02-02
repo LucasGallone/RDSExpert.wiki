@@ -25,3 +25,6 @@ The user can also choose to include the PS/PTY/PTYN and Radiotext history by che
 <br>
 <br>
 ![export-data-1-rsz](https://github.com/user-attachments/assets/01691db7-c97e-4e18-8bf0-59ac821cb7fd)
+<br>
+![export-data-2-rsz](https://github.com/user-attachments/assets/bb3d6f8d-5367-4424-9a45-c8d10ab314f7)
+![export-data-3-rsz](https://github.com/user-attachments/assets/6c2a0e22-570d-4eda-b8bc-b371d64ce91c)

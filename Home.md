@@ -1,5 +1,5 @@
 ## Getting started
-To begin, indicate the webserver URL you want to connect to, then click `Connect`.
+To begin, indicate the webserver URL you want to connect to, then click `Connect` or press your Enter key.
 <br>
 <br>
 If everything goes well, the status should change to `CONNECTED`.

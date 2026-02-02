@@ -1,5 +1,8 @@
 ## Alternative Frequencies (AF)
-This function allows receivers (mainly car tuners) to automatically switch to other frequencies of the same station, ensuring optimal reception for the listeners.
+<b>This section allows you to view the AF list(s) sent by the station you are listening to.</b>
+<br>
+<br>
+The AF function allows receivers (mainly car tuners) to automatically switch to other frequencies of the same station, ensuring optimal reception for the listeners.
 <br>
 <br>
 When the signal becomes weak and difficult to hear, the car tuner can switch to another frequency on the network, provided that it is in the list.
@@ -22,6 +25,9 @@ Method A is technically limited to 25 frequencies. Method B allows to transmit m
 The display in the decoder varies depending on the method used, for these reasons.
 
 ## Radiotext+
+<b>This section displays Radiotext+ tags detected on an RDS station and their contents</b>
+<br>
+<br>
 The `Radiotext+` function enhances interactivity by displaying information sent on the Radiotext (`RT A` and `RT B`) separately.
 <br>
 <br>
@@ -45,6 +51,9 @@ The `Radiotext+` section also includes a real-time display of the `Item Running`
 If these bits are being sent, the display lights up green.
 
 ## Enhanced Other Networks (EON)
+<b>This section allows you to view the EON list sent by the station you are listening to, if this function is enabled, with its complete content.</b>
+<br>
+<br>
 The `EON` function allows car tuners to monitor other stations, usually part of the same network as the one being listened to, in order to switch more efficiently to one of them when a traffic announcement is aired.
 <br>
 <br>
@@ -54,3 +63,79 @@ By clicking on one of the lines, you can see the `mapped frequencies` and the Me
 <br>
 <br>
 The tool also allows you to view `Linkage` and `PTY` information, whether the `TP` and `TA` flags are enabled, and whether a `PIN` value is being transmitted.
+
+
+## Groups Monitor
+
+<b>The `Groups Monitor` section allows you to view the live transmission activity of the different RDS groups.</b>
+<br>
+<br>
+Click `Start` to begin scrolling through the different groups, along with percentage statistics that show whether a group is transmitted more frequently than others.
+<br>
+The percentage is accompanied by the number of packets per group, which can be easily compared to the total number of decoded packets.
+<br>
+<br>
+You can easily find out what a group is for by placing your mouse cursor over it. A tooltip will appear with a description.
+<br>
+<br>
+If an `ODA` application is detected on group 3A, a message appears at the top of the `Groups Monitor` window with the service ID, its 4-character code, and the group to which this data is being sent.
+<br>
+RDSExpert has an official database of approximatively 70 different codes, allowing it to recognize different `ODA` applications based on the code sent by group 3A. The tool can also display the code of an application that is not recognized (If it is not present in the database).
+<br>
+<br>
+Clicking the `Show Groups Content` button allows you to view the content transmitted on a particular group in binary and ASCII formats.
+<br>
+Select the group you wish to monitor from the list, you should see the rows scroll by. Only one group can be monitored at a time.
+<br>
+<br>
+Clicking the `Show Hex Values` button displays the values ​​transmitted for up to four groups simultaneously, in hexadecimal format. To change the monitored group in each column, simply click on the header group and replace it with the desired group.
+<br>
+You can pause, reset, or stop the display at any time.
+<br>
+<br>
+Here are some examples of groups commonly sent over RDS:
+| Group | Utility / Function |
+| --- | --- |
+| 0A | This is the most common group: It transmits the `PI` code, `PS`, `PTY`, `TP`/`TA`/`MS` flags and the `AF` list. |
+| 1A | Sends `ECC` (Extended Country Code) and `LIC` (Language Indication Code) information, which allows identification of the country from which the station broadcasts as well as the language in which its programs are broadcast. <br> It is also used to send `PIN` values. |
+| 2A | Transmits `Radiotext`: Often used to display a slogan or the title of the song being aired by the station, as well as useful information for the listeners. |
+| 3A | Sends the list of the `ODA` applications being used: Allows the receiver to identify which ODA applications are used by the station (The most common examples are `Radiotext+` and `TMC`), if the station uses any. |
+| 4A | Clock Time (`CT`) : Transmits the date and time in order to synchronize the receivers clock, most often car tuners. This group is generally transmitted every 60 seconds, at the beginning of each minute. |
+| 10A | `PTYN`: Equivalent to `PTY`, but in a completely customized way as previously indicated in this documentation. |
+| 14A | `EON (Enhanced Other Networks)`: See the indications mentioned above in this documentation. |
+| 15A | `Long PS`: Allows a longer PS to be displayed, up to 32 characters, than the standard sent on group 0A which only permits 8 characters. |
+
+Groups 5A, 6A, 7A, 8A, 9A, 11A, 12A and 13A are free and generally used to transmit information related to Open Data Applications (`ODA`).
+<br>
+<br>
+Less frequently, and depending on the station, these same groups may have a "B" variant (0B and 2B, for example).
+<br>
+Their characteristics are the same, and they can replace the widely used "A" variants.
+
+## Traffic Message Channel (TMC)
+<b>This section allows you to decode and analyze the TMC data sent, if the station you are listening to offers this service.</b>
+<br>
+<br>
+Note: This decoder was implemented on a purely experimental basis.
+<br>
+<br>
+If the `TMC` service is available on the radio station being listened to, the `SERVICE DETECTED` indicator will light up. You can begin decoding the data by clicking the `START` button.
+<br>
+<br>
+Although this technology is becoming increasingly deprecated and is being phased out in Europe, some countries still use it.
+<br>
+For example, as of December 10, 2025: The United Kingdom still sends this type of data through the Classic FM network, and Germany also sends this information on the ARD network stations.
+<br>
+<br>
+The information displayed on the screen consists of the various traffic information events sent through the `TMC` service, with details if available (e.g. Road closures, congestion, accident, etc.). About 1500 messages can be recognized and decoded.
+<br>
+To preserve the web browsers performance, the display limit of unique messages is set to 500.
+<br>
+<br>
+The decoder includes an update counter that increases each time a message is sent for the same event.
+<br>
+<br>
+A raw location code is also displayed. It is not possible to know precisely where the event is located, as this would require access to a `TMC` database maintained by important companies, which is generally not freely available to the public.
+<br>
+<br>
+The `TMC` decoder displays details about each event, such as `CC` and `LTN` codes, the type of `emergency`, the `nature` of the alert, its `duration`, etc.

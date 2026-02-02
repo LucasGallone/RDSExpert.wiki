@@ -24,32 +24,6 @@ Method A is technically limited to 25 frequencies. Method B allows to transmit m
 <br>
 The display in the decoder varies depending on the method used, for these reasons.
 
-## Radiotext+
-<b>This section displays Radiotext+ tags detected on an RDS station and their contents</b>
-<br>
-<br>
-The `Radiotext+` function enhances interactivity by displaying information sent on the Radiotext (`RT A` and `RT B`) separately.
-<br>
-<br>
-For example, if a station displays the name of song it currently airs, Radiotext+ can retrieve the artist and song titles and display them separately.
-<br>
-This improves the display of this information on certain compatible car tuners.
-<br>
-<br>
-This function is not limited to this type of information: 63 different tags exist (For example, "Website/URL" or "SMS: Studio").
-<br>
-All of these tags can be recognized by RDSExpert thanks to an integrated database, which displays the tag type, its content, and its identification number (From 1 to 63).
-<br>
-<br>
-RDSExpert has a cache function for Radiotext+, meaning that the decoder memorizes all tags and their content and can display them even when they are not currently transmitted.
-<br>
-This is a handy way to ensure you don't miss a single one. In this case, the tag type is accompanied by the `CACHED` indicator, which disappears again as soon as the tag is transmitted again.
-<br>
-<br>
-The `Radiotext+` section also includes a real-time display of the `Item Running` and `Item Toggle` bits usage.
-<br>
-If these bits are being sent, the display lights up green.
-
 ## Enhanced Other Networks (EON)
 <b>This section allows you to view the EON list sent by the station you are listening to, if this function is enabled, with its complete content.</b>
 <br>
@@ -64,9 +38,7 @@ By clicking on one of the lines, you can see the `mapped frequencies` and the Me
 <br>
 The tool also allows you to view `Linkage` and `PTY` information, whether the `TP` and `TA` flags are enabled, and whether a `PIN` value is being transmitted.
 
-
 ## Groups Monitor
-
 <b>The `Groups Monitor` section allows you to view the live transmission activity of the different RDS groups.</b>
 <br>
 <br>
@@ -111,6 +83,32 @@ Groups 5A, 6A, 7A, 8A, 9A, 11A, 12A and 13A are free and generally used to trans
 Less frequently, and depending on the station, these same groups may have a "B" variant (0B and 2B, for example).
 <br>
 Their characteristics are the same, and they can replace the widely used "A" variants.
+
+## Radiotext+
+<b>This section displays Radiotext+ tags detected on an RDS station and their contents</b>
+<br>
+<br>
+The `Radiotext+` function enhances interactivity by displaying information sent on the Radiotext (`RT A` and `RT B`) separately.
+<br>
+<br>
+For example, if a station displays the name of song it currently airs, Radiotext+ can retrieve the artist and song titles and display them separately.
+<br>
+This improves the display of this information on certain compatible car tuners.
+<br>
+<br>
+This function is not limited to this type of information: 63 different tags exist (For example, "Website/URL" or "SMS: Studio").
+<br>
+All of these tags can be recognized by RDSExpert thanks to an integrated database, which displays the tag type, its content, and its identification number (From 1 to 63).
+<br>
+<br>
+RDSExpert has a cache function for Radiotext+, meaning that the decoder memorizes all tags and their content and can display them even when they are not currently transmitted.
+<br>
+This is a handy way to ensure you don't miss a single one. In this case, the tag type is accompanied by the `CACHED` indicator, which disappears again as soon as the tag is transmitted again.
+<br>
+<br>
+The `Radiotext+` section also includes a real-time display of the `Item Running` and `Item Toggle` bits usage.
+<br>
+If these bits are being sent, the display lights up green.
 
 ## Traffic Message Channel (TMC)
 <b>This section allows you to decode and analyze the TMC data sent, if the station you are listening to offers this service.</b>

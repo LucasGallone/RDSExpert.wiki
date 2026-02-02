@@ -1,6 +1,4 @@
 ![affichage-principal-v2](https://github.com/user-attachments/assets/2d251f75-7635-4259-8af1-a7f4b500e250)
-<br>
-<br>
 ## RDS indicators
 | Indicator | Description |
 | --- | --- |

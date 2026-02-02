@@ -9,7 +9,11 @@ Tune in to a frequency with a reasonable signal, RDS information should then app
 If the status shows `ERROR`, consult the `System Logs` section at the bottom of the page for more information about the problem.
 <br>
 <br>
-💡 <b>Connecting to a server using the RDSExpert tool will not add an additional user to the server's counter.</b> The tool simply connects to the server's RDS websocket and does not allow any control over the tuning. This means that if you connect to the same server for tuning from a different tab/window while using RDSExpert in another, only one user will be counted.
+💡 <b>Connecting to a server using the RDSExpert tool will not add an additional user to the server's counter.</b>
+<br>
+The tool simply connects to the server's RDS websocket and does not allow any control over the tuning.
+<br>
+This means that if you connect to the same server for tuning from a different tab/window while using RDSExpert in another, only one user will be counted.
 <br>
 <br>
 💡 If you want to quickly connect to a webserver, it is possible to use the `?url=` parameter followed by the URL of the server.

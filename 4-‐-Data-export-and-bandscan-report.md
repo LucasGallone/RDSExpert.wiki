@@ -22,7 +22,7 @@ In addition to the RDS information, the report contains a timestamp, the name of
 The modulation (Mono/Stereo) is also indicated along with the signal power (in dBf or dBuV format, depending on the user's choice).
 <br>
 <br>
-The user can also choose to include the PS/PTY/PTYN and Radiotext history by checking the corresponding boxes.
+The user can also choose to include the PS/PTY/PTYN and Radiotext histories by checking the corresponding boxes.
 <br>
 <br>
 ![export-data-1-rsz](https://github.com/user-attachments/assets/01691db7-c97e-4e18-8bf0-59ac821cb7fd)
@@ -31,13 +31,13 @@ The user can also choose to include the PS/PTY/PTYN and Radiotext history by che
 <br>
 ![export-data-3-rsz](https://github.com/user-attachments/assets/6c2a0e22-570d-4eda-b8bc-b371d64ce91c)
 
-## Detailed Bandscan report
+## Detailed bandscan report
 The concept is broadly the same as that of individual data export: RDS information is retrieved and stored in a text or PDF file.
 <br>
 However, the bandscan function allows you to record RDS information from the entire FM band of a server.
 <br>
 <br>
-To start a bandscan, click on “Record bandscan” (the button changes to “Stop bandscan” and starts flashing slowly) and start a manual bandscan on the server.
+To start a bandscan, click on “Record bandscan” (the button changes to “Stop recording” and starts flashing slowly) and start a manual bandscan on the server.
 <br>
 When you come across a frequency with RDS, the information is saved in memory.
 <br>
@@ -45,14 +45,17 @@ When you come across a frequency with RDS, the information is saved in memory.
 ![bouton-bandscan](https://github.com/user-attachments/assets/fa16ce89-c23c-4c29-81ea-31a0e247cb26)
 <br>
 <br>
-For a quality report, stay on each frequency for the time necessary to decode all information such as Radiotext.
+For a quality bandscan report, stay on each frequency during the necessary time to decode all information properly such as the Radiotext.
 <br>
-<b>In any case, stay on the frequency for at least 3 seconds after decoding the RDS. This is the required time it takes for RDSExpert to communicate with the TEF server API and retrieve information about the transmitter, signal level, etc.</b>
+<b>In any case, remain on the frequency for at least 3 seconds after decoding the RDS. This is the required time for RDSExpert to communicate with the TEF server API and retrieve information about the transmitter, signal level, etc.</b>
 <br>
 <br>
-At the end of your bandscan, click on the “Stop recording” button. A modal window will open with a preview of your bandscan report.
+At the end of your bandscan, click on the “Stop recording” button.
 <br>
-Depending on your preference, select dBf or dBuV for the signal unit, and enable the inclusion of PS, PTY, PTYN, and Radiotext histories if you want to.
+A modal window will open with a preview of your bandscan report.
+<br>
+<br>
+Depending on your preference, select dBf or dBuV for the signal unit, and decide if you want to include the PS, PTY, PTYN, and Radiotext histories.
 <br>
 <br>
 ![bandscan-1-rsz](https://github.com/user-attachments/assets/6aa84205-f8bc-4bea-848e-79f5333b1415)
@@ -70,7 +73,7 @@ It includes the frequency, PI code, PS, TP and TA flags, modulation (icon displa
 In addition, the service indicators are also displayed if present: ODA, RT+, EON, and TMC.
 <br>
 <br>
-If one of the stations in the list uses dynamic PS, then the PS indicated for that station will be purple.
+If one of the stations in the list has a dynamic PS, then the PS indicated for that station is in purple color.
 <br>
 In this case, the complete report for the station contains up to 14 messages of the dynamic PS. You can always find more by including the PS history on the export modal.
 <br>
@@ -81,6 +84,6 @@ In this case, the complete report for the station contains up to 14 messages of 
 By clicking on one of the stations in the list, you will be redirected to the complete report for that station, with all its RDS data.
 <br>
 <br>
-You can then navigate from one station to another by clicking on “Previous station” and “Next station”.
+You can then navigate from one station to another by clicking on the “Previous station” and “Next station” buttons at the top right of each report.
 <br>
-To return to the summary (list of stations) at any time, click on “Return to the summary”.
+To return to the stations list at any time, simply click on “Return to the summary”.

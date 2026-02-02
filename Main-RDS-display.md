@@ -1,5 +1,5 @@
-## Main RDS indicators
-| Function | Description |
+## RDS indicators
+| Indicator | Description |
 | --- | --- |
 | `TP` | `Traffic Program` <br> <br> When this flag is enabled, it generally means that the station may broadcast traffic information. <br> In reality, this flag is often enabled by default and primarily prevent car tuners to skip the station on automatic scan search. <br> <br> Therefore, it is frequently used by stations whose primary purpose is not to broadcast traffic information. Some receivers tend to ignore stations that do not transmit this flag. |
 | `TA` | `Traffic Announcement` <br> <br> This flag is used when a radio station is currently broadcasting traffic information. <br> It should not be confused with `TP`. <br> <br> When this flag is enabled along with `TP`, car tuners configured for "Traffic Announcement" will automatically switch to that station. The `TA` flag has no specific effect when `TP` is not active. |
@@ -19,7 +19,7 @@
 
 ## RDS flags
 
-| Function | Description |
+| Flag | Description |
 | --- | --- |
 | `Stereo` | Indicates whether the radio is in Stereo or Mono via the RDS. <br> Note: A radio that does not have this flag enabled is not necessarily in Mono. |
 | `Artificial Head` | This flag is considered as obsolete by the RDS Forum nowadays. |

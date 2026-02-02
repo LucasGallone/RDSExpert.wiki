@@ -24,4 +24,4 @@ The modulation (Mono/Stereo) is also indicated along with the signal power (in d
 The user can also choose to include the PS/PTY/PTYN and Radiotext history by checking the corresponding boxes.
 <br>
 <br>
-![export-data-1](https://github.com/user-attachments/assets/e2d82e86-2e49-4221-9b9f-a7e5b8419e0d)
+![export-data-1-rsz](https://github.com/user-attachments/assets/01691db7-c97e-4e18-8bf0-59ac821cb7fd)

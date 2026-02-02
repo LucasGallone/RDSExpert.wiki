@@ -1,4 +1,4 @@
-![affichage-principal](https://github.com/user-attachments/assets/7fcfda73-e820-48b1-8a8d-c54cbe6ab8b7)
+![affichage-principal](https://github.com/user-attachments/assets/bd7dc39f-6be3-4a1f-ba33-b6e3bdba32cd)
 <br>
 <br>
 ## RDS indicators

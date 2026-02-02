@@ -23,6 +23,10 @@ To automatically sort the frequencies and thus ignore the order configured by th
 Method A is technically limited to 25 frequencies. Method B allows to transmit much more, in the form of multiple lists with different "master" frequencies.
 <br>
 The display in the decoder varies depending on the method used, for these reasons.
+<br>
+<br>
+![af-1](https://github.com/user-attachments/assets/eb4527e3-7828-4c90-a6e4-c66b73a6053d)
+![af-2](https://github.com/user-attachments/assets/71d92b9c-3c54-4fc2-94f4-360699c45473)
 
 ## Enhanced Other Networks (EON)
 <b>This section allows you to view the EON list sent by the station you are listening to, if this function is enabled, with its complete content.</b>
@@ -37,6 +41,9 @@ By clicking on one of the lines, you can see the `mapped frequencies` and the Me
 <br>
 <br>
 The tool also allows you to view `Linkage` and `PTY` information, whether the `TP` and `TA` flags are enabled, and whether a `PIN` value is being transmitted.
+<br>
+<br>
+![eon](https://github.com/user-attachments/assets/c4ca2355-8f5c-4d83-a13a-91ff1923e007)
 
 ## Groups Monitor
 <b>The `Groups Monitor` section allows you to view the live transmission activity of the different RDS groups.</b>
@@ -55,14 +62,23 @@ If an `ODA` application is detected on group 3A, a message appears at the top of
 RDSExpert has an official database of approximatively 70 different codes, allowing it to recognize different `ODA` applications based on the code sent by group 3A. The tool can also display the code of an application that is not recognized (If it is not present in the database).
 <br>
 <br>
+![groups-monitor-1](https://github.com/user-attachments/assets/7117ff6d-beb8-42d7-b229-5d4bc87dfd30)
+<br>
+<br>
 Clicking the `Show Groups Content` button allows you to view the content transmitted on a particular group in binary and ASCII formats.
 <br>
 Select the group you wish to monitor from the list, you should see the rows scroll by. Only one group can be monitored at a time.
 <br>
 <br>
+![groups-monitor-2](https://github.com/user-attachments/assets/c13052b7-03e4-4670-a8e3-48709e67e5e2)
+<br>
+<br>
 Clicking the `Show Hex Values` button displays the values ​​transmitted for up to four groups simultaneously, in hexadecimal format. To change the monitored group in each column, simply click on the header group and replace it with the desired group.
 <br>
 You can pause, reset, or stop the display at any time.
+<br>
+<br>
+![groups-monitor-3](https://github.com/user-attachments/assets/4a411edf-5349-4b0a-a25c-2c5a4be3a9a6)
 <br>
 <br>
 Here are some examples of groups commonly sent over RDS:
@@ -109,6 +125,9 @@ This is a handy way to ensure you don't miss a single one. In this case, the tag
 The `Radiotext+` section also includes a real-time display of the `Item Running` and `Item Toggle` bits usage.
 <br>
 If these bits are being sent, the display lights up green.
+<br>
+<br>
+![rtplus](https://github.com/user-attachments/assets/73080fcd-a064-4897-af50-fb07f1f4373a)
 
 ## Traffic Message Channel (TMC)
 <b>This section allows you to decode and analyze the TMC data sent, if the station you are listening to offers this service.</b>
@@ -137,3 +156,6 @@ A raw location code is also displayed. It is not possible to know precisely wher
 <br>
 <br>
 The `TMC` decoder displays details about each event, such as `CC` and `LTN` codes, the type of `emergency`, the `nature` of the alert, its `duration`, etc.
+<br>
+<br>
+![tmc](https://github.com/user-attachments/assets/3d4b1217-18fa-4316-a097-6d36d9f2702f)

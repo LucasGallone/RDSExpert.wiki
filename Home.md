@@ -20,3 +20,6 @@ This means that if you connect to the same server for tuning from a different ta
 💡 If you want to quickly connect to a webserver, it is possible to use the `?url=` parameter followed by the URL of the server.
 <br>
 Example: `https://lucasgallone.github.io/RDSExpert/?url=https://tuner.tef-server.org/`
+<br>
+<br>
+And now, check the other pages of the Wiki to learn more about the decoder and how its various functions work!

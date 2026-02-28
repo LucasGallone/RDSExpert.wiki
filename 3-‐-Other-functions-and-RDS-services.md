@@ -25,7 +25,9 @@ Method A is technically limited to 25 frequencies. Method B allows to transmit m
 The display in the decoder varies depending on the method used, for these reasons.
 <br>
 <br>
-RDSExpert can display LW and MW frequencies, if they are present in the Method A list of the decoded RDS. In this case, these frequencies are displayed in purple boxes.
+RDSExpert can display LW and MW frequencies, if they are present in the Method A list of the decoded RDS.
+<br>
+In this case, these frequencies are displayed in purple boxes.
 <br>
 <br>
 ![af-1](https://github.com/user-attachments/assets/eb4527e3-7828-4c90-a6e4-c66b73a6053d)

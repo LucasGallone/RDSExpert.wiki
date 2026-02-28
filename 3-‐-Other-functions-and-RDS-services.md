@@ -75,7 +75,7 @@ Clicking the `Show Groups Content` button allows you to view the content transmi
 Select the group you wish to monitor from the list, you should see the rows scroll by. Only one group can be monitored at a time.
 <br>
 <br>
-![groups-monitor-2](https://github.com/user-attachments/assets/c13052b7-03e4-4670-a8e3-48709e67e5e2)
+![groups-content](https://github.com/user-attachments/assets/a3aab629-0b34-4e51-ac9c-f31e1b1e1ab5)
 <br>
 <br>
 Clicking the `Show Hex Values` button displays the values ​​transmitted for up to four groups simultaneously, in hexadecimal format. To change the monitored group in each column, simply click on the header group and replace it with the desired group.

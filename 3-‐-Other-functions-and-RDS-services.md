@@ -15,7 +15,7 @@ RDSExpert is able to display these frequency lists, indicating the type of metho
 The head of list ("Master" frequency) appears in a blue box as soon as it is decoded.
 <br>
 <br>
-By default, the list is displayed as configured by the engineer. This means it may not always be in the correct order.
+By default, the list is displayed as configured by the broadcaster. This means it may not always be in the correct order.
 <br>
 To automatically sort the frequencies and thus ignore the order configured by the engineer on the RDS encoder, you can click the `Frequency Sorting` button.
 <br>
@@ -23,6 +23,9 @@ To automatically sort the frequencies and thus ignore the order configured by th
 Method A is technically limited to 25 frequencies. Method B allows to transmit much more, in the form of multiple lists with different "master" frequencies.
 <br>
 The display in the decoder varies depending on the method used, for these reasons.
+<br>
+<br>
+RDSExpert can display LW and MW frequencies, if they are present in the Method A list of the decoded RDS. In this case, these frequencies are displayed in purple boxes.
 <br>
 <br>
 ![af-1](https://github.com/user-attachments/assets/eb4527e3-7828-4c90-a6e4-c66b73a6053d)

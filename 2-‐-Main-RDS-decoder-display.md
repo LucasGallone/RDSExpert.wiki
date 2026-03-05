@@ -45,6 +45,11 @@
 
 | Button | Function |
 | --- | --- |
+| `▶ Raw Data` | Allows the user to play any raw RDS recording in ASCII format. This includes recordings made with RDSExpert (using the "Record Raw Data" function) as well as recordings from RDS Spy, among others. |
 | `Record Raw Data` | Allows raw recordings of decoded RDS data, in ASCII format. <br> These recordings can then be played back at any time on RDSExpert, or on any RDS decoder that supports ASCII recordings. |
 | `Reset Data` | Allows you to manually force a reset of the RDS data being displayed on the screen. |
 | `Underscores OFF` | The state of this button changes when clicked: <br> <br> `Progressive underscores on RT`: The Radiotext is displayed progressively with a base of underscores. <br> This makes it easy to identify the position of the real-time RT decoding. <br> <br> `Underscores on PS & RT`: Allows spaces to be clearly displayed as underscores, both on the PS and Radiotext. <br> <br> `Underscores on PS only`: Allows spaces to be clearly displayed as underscores on the PS only. <br> This makes it easier to identify the PS disposal. <br> <br> `Underscores on RT only`: Allows spaces to be clearly displayed as underscores on the Radiotext only.
+| `PS / PTY / PTYN History` | Provides a history of PS, PTY, and PTYN data decoded from the station's RDS. |
+| `Radiotext History` | Provides a history of all decoded messages on lines A and B of the Radiotext. |
+| `Export Data` | Allows to export all data from the currently decoded RDS, in PDF and TXT format. |
+| `Record Bandscan` | Allows to save all RDS information decoded during a bandscan on a webserver, in PDF and TXT format. |

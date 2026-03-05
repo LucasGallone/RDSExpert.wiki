@@ -67,7 +67,10 @@ If an `ODA` application is detected on group 3A, a message appears at the top of
 RDSExpert has an official database of approximatively 70 different codes, allowing it to recognize different `ODA` applications based on the code sent by group 3A. The tool can also display the code of an application that is not recognized (If it is not present in the database).
 <br>
 <br>
-![groups-monitor-1](https://github.com/user-attachments/assets/7117ff6d-beb8-42d7-b229-5d4bc87dfd30)
+Slow Labelling Codes (SLC) are also displayed if sent on group 1A.
+<br>
+<br>
+![grp-monitor](https://github.com/user-attachments/assets/240dc17f-b1af-4e20-ad20-9df2a7ac8ce9)
 <br>
 <br>
 Clicking the `Show Groups Content` button allows you to view the content transmitted on a particular group in binary and ASCII formats.
@@ -75,7 +78,7 @@ Clicking the `Show Groups Content` button allows you to view the content transmi
 Select the group you wish to monitor from the list, you should see the rows scroll by. Only one group can be monitored at a time.
 <br>
 <br>
-![groups-content](https://github.com/user-attachments/assets/a3aab629-0b34-4e51-ac9c-f31e1b1e1ab5)
+![grp-monitor-content-viewer](https://github.com/user-attachments/assets/d07c8b4a-87cf-4243-9051-1192ca9c1e13)
 <br>
 <br>
 Clicking the `Show Hex Values` button displays the values ​​transmitted for up to four groups simultaneously, in hexadecimal format. To change the monitored group in each column, simply click on the header group and replace it with the desired group.

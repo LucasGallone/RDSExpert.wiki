@@ -1,4 +1,4 @@
-![example-rdsexpert-classicfm-rsz](https://github.com/user-attachments/assets/1417c316-6f09-4b6c-b0a2-2bb2abbb3eba)
+![affichage-principal-rdsexpert-rsz](https://github.com/user-attachments/assets/c9a183f1-1b2c-4249-a6ce-ad8e40bf5bca)
 ## RDS indicators
 | Indicator | Description |
 | --- | --- |

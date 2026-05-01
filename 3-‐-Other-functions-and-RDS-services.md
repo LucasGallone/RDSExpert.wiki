@@ -105,8 +105,6 @@ Groups 5A, 6A, 7A, 8A, 9A, 11A, 12A and 13A are free and generally used to trans
 <br>
 <br>
 Less frequently, and depending on the station, these same groups may have a "B" variant (0B and 2B, for example).
-<br>
-Their characteristics are the same, and they can replace the widely used "A" variants.
 
 ## Radiotext+
 <b>This section displays Radiotext+ tags detected on an RDS station and their contents</b>

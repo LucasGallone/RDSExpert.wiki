@@ -191,7 +191,7 @@ For example, as of December 10, 2025: The United Kingdom still sends this type o
 <br>
 The information displayed on the screen consists of the various traffic information events sent through the `TMC` service, with details if available (e.g. Road closures, congestion, accident, etc.). About 1500 types of events can be recognized and decoded.
 <br>
-To preserve the web browsers performance, the display limit of unique events is set to 500.
+To preserve the web browsers performance, the display limit of unique messages/events is set to 500.
 <br>
 <br>
 The decoder includes an update counter that increases each time a message is sent for the same event.

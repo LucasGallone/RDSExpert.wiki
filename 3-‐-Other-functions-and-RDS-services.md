@@ -61,7 +61,10 @@ By clicking on one of the lines, you can see the `mapped frequencies` and the Me
 The tool also allows you to view `Linkage` and `PTY` information, whether the `TP` and `TA` flags are enabled, and whether a `PIN` value is being transmitted.
 <br>
 <br>
-![eon](https://github.com/user-attachments/assets/c4ca2355-8f5c-4d83-a13a-91ff1923e007)
+The number of stations found in the EON list is indicated at the top of the section. Underscores on the PS fields represent spaces.
+<br>
+<br>
+<img width="1377" alt="eon-list" src="https://github.com/user-attachments/assets/251af81b-425a-47c1-b126-267d56c350d2" />
 
 ## Groups Monitor
 <b>The `Groups Monitor` section allows you to view the live transmission activity of the different RDS groups.</b>
@@ -186,7 +189,7 @@ Although this technology is becoming increasingly deprecated and is being phased
 For example, as of December 10, 2025: The United Kingdom still sends this type of data through the Classic FM network, and Germany also sends this information on the ARD network stations.
 <br>
 <br>
-The information displayed on the screen consists of the various traffic information events sent through the `TMC` service, with details if available (e.g. Road closures, congestion, accident, etc.). About 1500 messages can be recognized and decoded.
+The information displayed on the screen consists of the various traffic information events sent through the `TMC` service, with details if available (e.g. Road closures, congestion, accident, etc.). About 1500 types of events can be recognized and decoded.
 <br>
 To preserve the web browsers performance, the display limit of unique messages is set to 500.
 <br>

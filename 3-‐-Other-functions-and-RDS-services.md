@@ -10,7 +10,8 @@ When the signal becomes weak and difficult to hear, the car tuner can switch to 
 This is particularly useful when driving, allowing for seamless switching between the different transmitters used by the station.
 <br>
 <br>
-RDSExpert is able to display these frequency lists, indicating the type of method used (A or B).
+RDSExpert is able to display these frequency lists, indicating the type of method used (A or B), but also the number of expected frequencies (the number sent at the beginning of the list), and the number of decoded frequencies. This allows the user to know if all the frequencies in the AF list have been decoded.
+<br>
 <br>
 The head of list ("Master" frequency) appears in a blue box as soon as it is decoded.
 <br>
@@ -30,8 +31,20 @@ RDSExpert can display LW and MW frequencies, if they are present in the Method A
 In this case, these frequencies are displayed in purple boxes.
 <br>
 <br>
-![af-1](https://github.com/user-attachments/assets/eb4527e3-7828-4c90-a6e4-c66b73a6053d)
-![af-2](https://github.com/user-attachments/assets/71d92b9c-3c54-4fc2-94f4-360699c45473)
+For Method B lists, frequencies with a regional programme indicator are indicated with the mention "[REG]".
+
+---
+
+In the following example, showing a Method A list, all expected frequencies were successfully decoded:
+<br>
+<br>
+<img width="1386" alt="af1" src="https://github.com/user-attachments/assets/a3dd6d43-a3d2-4fbc-ac74-c54f169a17f1" />
+<br>
+<br>
+Here, we have a Method B list with the "regional program" indicator on all frequencies:
+<br>
+<br>
+<img width="1387" alt="af2" src="https://github.com/user-attachments/assets/f3c58748-b417-42f5-a849-4049ad5e0c72" />
 
 ## Enhanced Other Networks (EON)
 <b>This section allows you to view the EON list sent by the station you are listening to, if this function is enabled, with its complete content.</b>

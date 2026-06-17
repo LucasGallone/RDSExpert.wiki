@@ -70,12 +70,16 @@ RDSExpert has an official database of approximatively 70 different codes, allowi
 Slow Labelling Codes (SLC) are also displayed if sent on group 1A.
 <br>
 <br>
-![grp-monitor](https://github.com/user-attachments/assets/240dc17f-b1af-4e20-ad20-9df2a7ac8ce9)
-<br>
-<br>
+<img width="1377" alt="group-analyzer-1" src="https://github.com/user-attachments/assets/33e97655-625e-4b73-9524-e76f3696c514" />
+
+---
+
 Clicking the `Show Groups Content` button allows you to view the content transmitted on a particular group in binary and ASCII formats.
 <br>
 Select the group you wish to monitor from the list, you should see the rows scroll by. Only one group can be monitored at a time.
+<br>
+<br>
+If you wish to save time, you can also directly click on a group in the "Group Distribution Statistics" section to be redirected to the monitoring panel for that group.
 <br>
 <br>
 ![grp-monitor-content-viewer](https://github.com/user-attachments/assets/d07c8b4a-87cf-4243-9051-1192ca9c1e13)
@@ -87,8 +91,27 @@ You can pause, reset, or stop the display at any time.
 <br>
 <br>
 ![groups-monitor-3](https://github.com/user-attachments/assets/4a411edf-5349-4b0a-a25c-2c5a4be3a9a6)
+
+---
+
+By clicking the button next to "Group Distribution Statistics", you can access a representation of the group distribution in the form of graphs (Pie chart and bar charts).
+<br>
+This allows you to clearly visualize how the groups are sent, which ones are favored, and which ones are not.
 <br>
 <br>
+<img width="1271" alt="grp-distrib-1" src="https://github.com/user-attachments/assets/58dc53ad-01d2-4364-9ddb-2bdda33a49e8" />
+<br>
+<br>
+By placing your mouse cursor over one of the decoded groups, you will be able to see its distribution percentage.
+<br>
+<br>
+<img width="1265" alt="grp-distrib-2" src="https://github.com/user-attachments/assets/1ebc64d8-9230-4443-8449-970c8d59be30" />
+<br>
+<br>
+<img width="1262" alt="grp-distrib-3" src="https://github.com/user-attachments/assets/2f5b4803-4978-48cd-ae03-c4909b73eafb" />
+
+---
+
 Here are some examples of groups commonly sent over RDS:
 | Group | Utility / Function |
 | --- | --- |

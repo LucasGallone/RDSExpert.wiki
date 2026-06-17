@@ -31,7 +31,7 @@ RDSExpert can display LW and MW frequencies, if they are present in the Method A
 In this case, these frequencies are displayed in purple boxes.
 <br>
 <br>
-For Method B lists, frequencies with a regional programme indicator are indicated with the mention "[REG]".
+For Method B lists, frequencies with a regional program indicator are displayed with the mention "[REG]".
 
 ---
 
